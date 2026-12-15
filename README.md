@@ -4,6 +4,8 @@ Personalized GIF welcome overlay for **one registered USB drive on your own Wind
 
 **No TOPIUM background monitor, startup tray process, continuous polling, or idle custom-program RAM usage.** Windows' built-in Task Scheduler performs event triggering. **Windows CI built an executable successfully and passed its automated tests. The physical USB insertion trigger and visible GIF playback have not yet been verified on a user's laptop.**
 
+**GIF selection:** Use only GIFs you created or trust. The published beta predates the Pillow 13 update. For testing, prefer a fresh build from the current source.
+
 ## What the app looks like to a user
 
 1. Download [**TOPIUM-USB-INTRO.exe (v0.2.0-beta.1)**](https://github.com/t8pium/topium-usb-intro/releases/download/v0.2.0-beta.1/TOPIUM-USB-INTRO.exe) from the verified GitHub beta release. It is a graphical Windows app; Python is *not* required to run the compiled executable.
